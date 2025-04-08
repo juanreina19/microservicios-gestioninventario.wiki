@@ -1,3 +1,5 @@
+### Requerimientos no funcionales
+***
 | ID    | Requerimiento No Funcional                                                                 |
 |-|-|
 | RNF1  | El cálculo del valor total no debe realizarse en el mismo servicio que administra los productos. Debe delegarse a un microservicio independiente. |

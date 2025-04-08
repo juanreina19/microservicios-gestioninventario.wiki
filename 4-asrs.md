@@ -12,7 +12,7 @@
 
 ---
 
-## 🛠️ ASR (Architecturally Significant Requirements)
+## ASR (Architecturally Significant Requirements)
 
 | ID    | ASR (Requerimiento Arquitectónicamente Significativo)                                                            | Atributo(s) Afectado(s)              |
 |-------|------------------------------------------------------------------------------------------------------------------|--------------------------------------|

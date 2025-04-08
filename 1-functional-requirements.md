@@ -1,3 +1,6 @@
+### Requerimientos funcionales
+
+***
 | ID   | Requerimiento Funcional                                                                 |
 |------|-------------------------------------------------------------------------------------------|
 | RF1  | El sistema debe permitir registrar nuevos productos con nombre, código único, precio unitario y cantidad disponible. |

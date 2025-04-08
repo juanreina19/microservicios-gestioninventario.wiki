@@ -1,7 +1,5 @@
 ## Atributos de Calidad
 
-### 🧩 Relación entre Atributos de Calidad y Requerimientos No Funcionales
-
 | Atributo de Calidad    | Requerimiento No Funcional Relacionado                                                                              |
 |------------------------|----------------------------------------------------------------------------------------------------------------------|
 | **Modularidad**        | RNF1: El cálculo del valor total no debe realizarse en el mismo servicio que administra los productos.               |
